@@ -1,3 +1,0 @@
-# Database
-
-- [ ] Set up testing
