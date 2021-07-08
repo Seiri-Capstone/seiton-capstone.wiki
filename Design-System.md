@@ -3,6 +3,7 @@
 ## Board
 
 - Cards should have padding, visually pleasing, easily distinguishable
+- We incorporated visual elements
 
 ## Adding font
 
