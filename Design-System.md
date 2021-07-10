@@ -13,8 +13,6 @@ search from [font source](https://fontsource.org/docs/getting-started) and simpl
 
 [Configuring Darkmode](https://twind.dev/handbook/configuration.html#dark-mode) is as easy as defining an alternative color in Twind. Case in point:
 
-```js
-tw`
-  bg-white text-black
-  dark:(bg-gray-800 text-white)`
-```
+## Tailwind
+
+- Typography Tailwind
